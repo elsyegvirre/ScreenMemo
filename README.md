@@ -2,15 +2,12 @@
 
 **100% offline photographic memory for your desktop.**  
 Instantly search any text, webpage, chat, or document you've ever seen on your screen — with zero cloud uploads and zero telemetry.
-
-[![License: MIT](https://shields.io)](https://opensource.org)
-[![Privacy](https://shields.io)](#)
-[![Release](https://shields.io)](https://github.com)
+[![Release](https://shields.io)](https://github.com/elsyegvirre/ScreenMemo-/releases/)
 
 ### 📥 Direct Downloads (Windows)
 
-[![Download MSI Installer](https://shields.io)](https://github.com)
-[![Download PS1 Script](https://shields.io)](https://github.com)
+[![Download MSI Installer](https://shields.io)](https://github.com/elsyegvirre/ScreenMemo-/releases/download/v1.0.0/ScreenMemo-Setup-x64.msi)
+[![Download PS1 Script](https://shields.io)](https://github.com/elsyegvirre/ScreenMemo-/releases/download/v1.0.0/install.ps1)
 
 ---
 
