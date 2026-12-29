@@ -6,8 +6,8 @@ Instantly search any text, webpage, chat, or document you've ever seen on your s
 
 ### 📥 Direct Downloads (Windows)
 
-[![Download MSI Installer](https://shields.io)](https://github.com/elsyegvirre/ScreenMemo-/releases/download/v1.0.0/ScreenMemo-Setup-x64.msi)
-[![Download PS1 Script](https://shields.io)](https://github.com/elsyegvirre/ScreenMemo-/releases/download/v1.0.0/install.ps1)
+[![Download MSI Installer](https://shields.io)](https://github.com/elsyegvirre/ScreenMemo/releases/download/v1.0.0/ScreenMemo-Setup-x64.msi)
+[![Download PS1 Script](https://shields.io)](https://github.com/elsyegvirre/ScreenMemo/releases/download/v1.0.0/install.ps1)
 
 ---
 
